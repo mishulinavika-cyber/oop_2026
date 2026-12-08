@@ -1,0 +1,11 @@
+#ifndef GAME_MODIFIER_H
+#define GAME_MODIFIER_H
+
+enum class GameModifier {
+  ONE_ABILITY_PER_TURN,
+  RANDOM_STATUS_EACH_TURN,
+  KEEP_STATUSES_ON_LEVEL_UP,
+  NO_ABILITY_UPGRADE
+};
+
+#endif

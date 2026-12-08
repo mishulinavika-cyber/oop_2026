@@ -1,0 +1,14 @@
+#ifndef ABILITY_RESULT_H
+#define ABILITY_RESULT_H
+
+enum class AbilityResult {
+  SUCCESS,
+  NOT_ENOUGH_ENERGY,
+  OUT_OF_RANGE,
+  IMPASSABLE_CELL,
+  CELL_OCCUPIED,
+  INVALID_TARGET,
+  OVERLOADED
+};
+
+#endif

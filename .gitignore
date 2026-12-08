@@ -1,0 +1,9 @@
+Microsoft VS Code/
+*.o
+*.d
+game
+test_runner
+savegame.txt
+.vscode/
+.clang-format
+output/
