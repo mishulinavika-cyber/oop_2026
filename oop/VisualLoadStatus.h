@@ -1,0 +1,14 @@
+#ifndef VISUAL_LOAD_STATUS_H
+#define VISUAL_LOAD_STATUS_H
+
+enum class VisualLoadStatus {
+  SUCCESS,
+  FILE_NOT_FOUND,
+  INVALID_FORMAT,
+  UNKNOWN_MODE,
+  UNKNOWN_ENTITY,
+  INVALID_SYMBOL,
+  UNKNOWN_COLOR
+};
+
+#endif

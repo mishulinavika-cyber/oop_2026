@@ -1,0 +1,15 @@
+# Настройки визуализации: РЕЖИМ СУЩНОСТЬ СИМВОЛ ЦВЕТ
+# Режимы: NORMAL, ENEMY_HIGHLIGHT, IMPASSABLE_HIGHLIGHT, STATUS_HIGHLIGHT
+# Сущности: PLAYER, ENEMY, ALLY, FACTORY, PASSABLE, IMPASSABLE, STATUS, UNKNOWN
+# Цвета: default, red, green, yellow, blue, magenta, cyan, white
+
+NORMAL PLAYER @ green
+NORMAL ENEMY & red
+NORMAL ALLY + cyan
+NORMAL FACTORY M yellow
+NORMAL PASSABLE . default
+NORMAL IMPASSABLE # white
+NORMAL UNKNOWN ? default
+ENEMY_HIGHLIGHT ENEMY ! red
+IMPASSABLE_HIGHLIGHT IMPASSABLE X magenta
+STATUS_HIGHLIGHT STATUS * blue
